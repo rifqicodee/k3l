@@ -33,7 +33,8 @@ export const MISSION_CARDS = [
     image: "photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=70",
     title: "Keselamatan Kerja",
     subtitle: "Pencegahan aktif",
-    description: "Mencegah kecelakaan melalui standar, prosedur, dan APD yang tepat di setiap lini kerja.",
+    description:
+      "Mencegah kecelakaan melalui standar, prosedur, dan APD yang tepat di setiap lini kerja.",
   },
   {
     id: "kesehatan",
@@ -41,7 +42,8 @@ export const MISSION_CARDS = [
     image: "photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=70",
     title: "Kesehatan Kerja",
     subtitle: "Jaga kesejahteraan",
-    description: "Pencegahan penyakit akibat kerja serta menjaga kesehatan fisik dan mental pekerja.",
+    description:
+      "Pencegahan penyakit akibat kerja serta menjaga kesehatan fisik dan mental pekerja.",
   },
   {
     id: "lingkungan",
@@ -49,7 +51,8 @@ export const MISSION_CARDS = [
     image: "photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70",
     title: "Lingkungan Kerja",
     subtitle: "Berdaya bersama",
-    description: "Menciptakan area kerja yang bersih, aman, dan berkelanjutan untuk semua.",
+    description:
+      "Menciptakan area kerja yang bersih, aman, dan berkelanjutan untuk semua.",
   },
 ];
 
@@ -72,7 +75,8 @@ export const MODULES: CourseModule[] = [
     slug: "inspeksi-apd",
     title: "Inspeksi APD Harian",
     subtitle: "Alat Pelindung Diri",
-    description: "Periksa kelengkapan APD sebelum masuk area produksi — helm, sepatu, sarung tangan, dan pelindung telinga.",
+    description:
+      "Periksa kelengkapan APD sebelum masuk area produksi — helm, sepatu, sarung tangan, dan pelindung telinga.",
     image: "photo-1625244724120-1fd1d34d00f6?auto=format&fit=crop&w=900&q=70",
     icon: "prevention",
     level: "Dasar",
@@ -84,7 +88,8 @@ export const MODULES: CourseModule[] = [
     slug: "budaya-selamat",
     title: "Budaya Kerja Selamat",
     subtitle: "Safety Culture",
-    description: "Bangun kebiasaan bekerja aman: keteladanan pimpinan, pelaporan bahaya, dan komunikasi keselamatan.",
+    description:
+      "Bangun kebiasaan bekerja aman: keteladanan pimpinan, pelaporan bahaya, dan komunikasi keselamatan.",
     image: "photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=70",
     icon: "community",
     level: "Menengah",
@@ -96,7 +101,8 @@ export const MODULES: CourseModule[] = [
     slug: "siap-darurat",
     title: "Kesiapan Darurat",
     subtitle: "Emergency Response",
-    description: "Prosedur evakuasi, P3K, dan penanganan kebakaran agar setiap pekerja siap menghadapi keadaan darurat.",
+    description:
+      "Prosedur evakuasi, P3K, dan penanganan kebakaran agar setiap pekerja siap menghadapi keadaan darurat.",
     image: "photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=70",
     icon: "emergency",
     level: "Lanjutan",
@@ -137,38 +143,38 @@ export const NEWS: NewsItem[] = [
 export const TEAM: TeamMember[] = [
   {
     id: "member-1",
-    name: "Nama Anggota 1",
-    nim: "253107040011",
+    name: "Muh. Fadlan Kamil",
+    nim: "263107040035",
     role: "Mahasiswa Teknologi Informasi",
-    bio: "Fokus pada penelitian konten edukasi K3L dan riset regulasi.",
+    bio: "",
   },
   {
     id: "member-2",
-    name: "Nama Anggota 2",
-    nim: "253107040003",
+    name: "M. Rifqi Aziz",
+    nim: "263107040008",
     role: "Mahasiswa Teknologi Informasi",
-    bio: "Menyusun materi manajemen risiko dan regulasi K3L.",
+    bio: "",
   },
   {
     id: "member-3",
-    name: "Nama Anggota 3",
-    nim: "253107040043",
+    name: "Angelina Florensia Kristianti",
+    nim: "263107040018",
     role: "Mahasiswa Teknologi Informasi",
-    bio: "Merancang pengalaman pengguna situs edukasi K3L.",
+    bio: "",
   },
   {
     id: "member-4",
-    name: "Nama Anggota 4",
-    nim: "253107040000",
+    name: "Farhatun Nisa",
+    nim: "263107040011",
     role: "Mahasiswa Teknologi Informasi",
-    bio: "Meneliti kasus kecelakaan kerja dan solusi pencegahannya.",
+    bio: "",
   },
   {
     id: "member-5",
-    name: "Nama Anggota 5",
-    nim: "253107040000",
+    name: "Aulia Silviana Puspita Ningrum",
+    nim: "263107040047",
     role: "Mahasiswa Teknologi Informasi",
-    bio: "Menyusun materi kesehatan kerja dan keselamatan lingkungan.",
+    bio: "",
   },
 ];
 
