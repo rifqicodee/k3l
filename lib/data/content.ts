@@ -139,7 +139,16 @@ export const NEWS: NewsItem[] = [
 
 /* ---------------- TIM ---------------- */
 
-// TODO: isi data anggota sesungguhnya di sini (nama, NIM, peran) — foto opsional (URL).
+/* ------------------------------------------------------------
+ * DATA ANGGOTA TIM (Tentang Kami)
+ *
+ * Foto: simpan file di `public/images/team/` (mis. member-1.jpg),
+ * lalu isi field `image` dengan path-nya, contoh:
+ *   image: "/images/team/member-1.jpg"
+ *
+ * Jika `image` dibiarkan kosong (""), kartu otomatis menampilkan
+ * placeholder inisial + tulisan "Foto menyusul".
+ * ------------------------------------------------------------ */
 export const TEAM: TeamMember[] = [
   {
     id: "member-1",
@@ -147,6 +156,7 @@ export const TEAM: TeamMember[] = [
     nim: "263107040035",
     role: "Mahasiswa Teknologi Informasi",
     bio: "",
+    image: "/images/team/Fadlan.png",
   },
   {
     id: "member-2",
@@ -154,6 +164,7 @@ export const TEAM: TeamMember[] = [
     nim: "263107040008",
     role: "Mahasiswa Teknologi Informasi",
     bio: "",
+    image: "/images/team/Aziz.png",
   },
   {
     id: "member-3",
@@ -161,6 +172,7 @@ export const TEAM: TeamMember[] = [
     nim: "263107040018",
     role: "Mahasiswa Teknologi Informasi",
     bio: "",
+    image: "/images/team/Angel.png",
   },
   {
     id: "member-4",
@@ -168,6 +180,7 @@ export const TEAM: TeamMember[] = [
     nim: "263107040011",
     role: "Mahasiswa Teknologi Informasi",
     bio: "",
+    image: "/images/team/Farha.png",
   },
   {
     id: "member-5",
@@ -175,15 +188,6 @@ export const TEAM: TeamMember[] = [
     nim: "263107040047",
     role: "Mahasiswa Teknologi Informasi",
     bio: "",
+    image: "/images/team/Aul.png",
   },
 ];
-
-/* ---------------- FOTO PROFIL TIM ---------------- */
-
-export const TEAM_IMAGES = new Map<string, string>([
-  ["member-1", "photo-1581091226825-a6a2a5aee158"],
-  ["member-2", "photo-1581093588401-fbb62a02f120"],
-  ["member-3", "photo-1571844307880-751c6d86f3f3"],
-  ["member-4", "photo-1507003211169-0a1dd7228f2d"],
-  ["member-5", "photo-1494790108377-be9c29b29330"],
-]);

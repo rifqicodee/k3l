@@ -19,6 +19,8 @@ export default function TentangKamiPage() {
         title="Kami Membangun Budaya Selamat, Bersama."
         lead="Kami adalah mahasiswa Teknologi Informasi yang membangun K3L Hub untuk memahami dan menyebarkan pentingnya Keselamatan, Kesehatan Kerja, dan Lingkungan (K3L) di berbagai bidang industri."
         image="photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=70"
+        // Ganti dengan foto kelompok sendiri, mis. "/images/team/hero.jpg"
+        // (simpan file-nya di public/images/team/).
         imageAlt="Tim berkolaborasi dengan semangat kebersamaan"
       />
 
@@ -42,13 +44,23 @@ export default function TentangKamiPage() {
             <Reveal className="rounded-3xl bg-olive-dark p-6 text-white sm:p-8">
               <p className="text-sm leading-relaxed text-white/85">
                 <strong className="font-bold text-lime-accent">Catatan:</strong>{" "}
-                data profil di atas masih placeholder — ganti nama, NIM, foto,
-                dan peran asli Anda di{" "}
+                data profil di atas masih placeholder — ganti nama, NIM, dan peran
+                asli Anda di{" "}
                 <code className="rounded bg-white/10 px-1.5 py-0.5 text-xs">
                   lib/data/content.ts
                 </code>{" "}
-                (array <code className="text-xs">TEAM</code> &{" "}
-                <code className="text-xs">TEAM_IMAGES</code>).
+                (array <code className="text-xs">TEAM</code>). Untuk memasang foto,
+                simpan file di folder{" "}
+                <code className="rounded bg-white/10 px-1.5 py-0.5 text-xs">
+                  public/images/team/
+                </code>{" "}
+                lalu isi field <code className="text-xs">image</code> dengan path
+                fotonya, misalnya{" "}
+                <code className="rounded bg-white/10 px-1.5 py-0.5 text-xs">
+                  image: &quot;/images/team/member-1.jpg&quot;
+                </code>
+                . Selama foto belum diisi, kartu menampilkan placeholder inisial
+                bertuliskan &quot;Foto menyusul&quot;.
               </p>
             </Reveal>
           </div>

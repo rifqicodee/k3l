@@ -31,7 +31,13 @@ export function ArticleHero({
         </Reveal>
         <Reveal direction="left" className="relative aspect-[4/3] overflow-hidden rounded-3xl">
           <Image
-            src={`https://images.unsplash.com/${image}`}
+            src={
+              // Terima path lokal (mis. "/images/...") maupun URL penuh,
+              // selain itu dianggap ID foto Unsplash.
+              image.startsWith("/") || image.startsWith("http")
+                ? image
+                : `https://images.unsplash.com/${image}`
+            }
             alt={imageAlt}
             fill
             sizes="(max-width: 768px) 100vw, 45vw"

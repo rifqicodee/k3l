@@ -1,10 +1,9 @@
 "use client";
 
-import { TEAM, TEAM_IMAGES } from "@/lib/data/content";
+import { TEAM } from "@/lib/data/content";
+import { avatarPlaceholder, photoPlaceholder } from "@/lib/placeholder";
 import { RevealGroup, RevealItem } from "@/components/animated/reveal";
 import ProfileCard from "@/components/animated/profile-card";
-
-const FALLBACK_IMAGE = "photo-1519389950473-47ba0277781c";
 
 const contactMember = (name: string) => {
   const subject = encodeURIComponent(`Halo tim K3L Hub — pesan untuk ${name}`);
@@ -18,9 +17,10 @@ export function TeamGrid() {
       stagger={0.06}
     >
       {TEAM.map((member) => {
-        const imageId = TEAM_IMAGES.get(member.id) ?? FALLBACK_IMAGE;
-        const imageUrl = `https://images.unsplash.com/${imageId}?auto=format&fit=crop&w=680&q=75`;
-        const miniUrl = `https://images.unsplash.com/${imageId}?auto=format&fit=crop&w=96&q=60`;
+        // `image` kosong → tampilkan placeholder inisial (bukan foto stok).
+        const photo = member.image?.trim();
+        const imageUrl = photo || photoPlaceholder(member.name);
+        const miniUrl = photo || avatarPlaceholder(member.name);
 
         return (
           <RevealItem key={member.id} className="flex justify-center">
